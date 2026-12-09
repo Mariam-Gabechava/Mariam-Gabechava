@@ -15,7 +15,7 @@ HTML5 • CSS3 • Git • GitHub • VS Code • Canva
 
 📫 დამიკავშირდით
 
-• LinkedIn: https://linkedin.com
+• LinkedIn: https://linkedin.com/in/mariami-gabechava-a3b1b8455/
 • Email: mariamigabechava3@gmail.com
 • ლოკაცია: ბათუმი, საქართველო
 
@@ -36,6 +36,6 @@ HTML5 • CSS3 • Git • GitHub • VS Code • Canva
 
 📫 Get in Touch
 
-• LinkedIn: https://linkedin.com
+• LinkedIn: https://linkedin.com/in/mariami-gabechava-a3b1b8455/
 • Email: mariamigabechava3@gmail.com
 • Location: Batumi, Georgia
