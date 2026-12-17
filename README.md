@@ -1,7 +1,6 @@
 გამარჯობა, მე ვარ მარიამ გაბეჩავა 👋
 
-Front-End Development-ის სტუდენტი Skillwill College-ში
-ამჟამად ვსწავლობ Front-End დეველოპმენტს Skillwill College-ში და ორიენტირებული ვარ თანამედროვე, სემანტიკური და მომხმარებელზე მორგებული ვებსაიტების შექმნაზე (HTML5, CSS3, Git/GitHub). ტექნოლოგიური სფეროს პარალელურად, მაქვს გაყიდვების, მომხმარებელთა მომსახურებისა და ადმინისტრირების მრავალწლიანი გამოცდილება, ასევე კომუნიკაციის ძლიერი უნარები ქართულ, თურქულ, ინგლისურ და რუსულ ენებზე. მუდმივი სწავლის დიდი სურვილით, მზად ვარ ახალი გამოწვევების მისაღებად და დეველოპერად განვითარებისთვის.
+ამჟამად ვსწავლობ Front-End Development-ს Skillwill College-ში და ორიენტირებული ვარ თანამედროვე, სემანტიკური და მომხმარებელზე მორგებული ვებსაიტების შექმნაზე (HTML5, CSS3, Git/GitHub). ტექნოლოგიური სფეროს პარალელურად, მაქვს გაყიდვების, მომხმარებელთა მომსახურებისა და ადმინისტრირების მრავალწლიანი გამოცდილება, ასევე კომუნიკაციის ძლიერი უნარები ქართულ, თურქულ, ინგლისურ და რუსულ ენებზე. მუდმივი სწავლის დიდი სურვილით, მზად ვარ ახალი გამოწვევების მისაღებად და დეველოპერად განვითარებისთვის
 
 🛠 ტექნოლოგიები და ინსტრუმენტები
 
@@ -21,7 +20,6 @@ HTML5 • CSS3 • Git • GitHub • VS Code • Canva
 
 Mariam Gabechava 👋
 
-Front-End Development Student at Skillwill College
 I am currently studying Front-End Development at Skillwill College, focusing on building modern, semantic, and user-friendly websites (HTML5, CSS3, Git/GitHub). Alongside my tech journey, I bring several years of experience in sales, customer service, and administration, with strong communication skills in Georgian, Turkish, English, and Russian. Passionate about continuous learning, I am excited to take on new challenges and grow as a developer.
 
 🛠 Tech Stack & Tools
